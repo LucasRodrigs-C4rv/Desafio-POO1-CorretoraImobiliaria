@@ -1,0 +1,4 @@
+C:\CorretoraImobiliaria\obj\Debug\net9.0\CorretoraImobiliaria.GeneratedMSBuildEditorConfig.editorconfig
+C:\CorretoraImobiliaria\obj\Debug\net9.0\CorretoraImobiliaria.AssemblyInfoInputs.cache
+C:\CorretoraImobiliaria\obj\Debug\net9.0\CorretoraImobiliaria.AssemblyInfo.cs
+C:\CorretoraImobiliaria\obj\Debug\net9.0\CorretoraImobiliaria.csproj.CoreCompileInputs.cache
